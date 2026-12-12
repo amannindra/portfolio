@@ -47,7 +47,7 @@ export default function LLNLPage() {
           Click the poster to open it full size.
         </p>
 
-        <ExperienceCard {...llnl} images={[]} />
+        <ExperienceCard {...llnl} images={[]} detailHref={null} />
       </div>
     </div>
   );

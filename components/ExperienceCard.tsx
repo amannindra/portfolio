@@ -26,6 +26,7 @@ interface ExperienceCardProps {
   github?: string | null;
   link?: string | null;
   detailHref?: string | null;
+  detailLabel?: string;
 }
 
 export default function ExperienceCard({
@@ -38,6 +39,7 @@ export default function ExperienceCard({
   github,
   link,
   detailHref,
+  detailLabel = "View research case study",
 }: ExperienceCardProps) {
   const bullets = Array.isArray(description) ? description : [description];
   const thumbnail = images && images.length > 0 ? images[0] : null;
@@ -101,7 +103,7 @@ export default function ExperienceCard({
                 href={detailHref}
                 className="group/link inline-flex items-center gap-1.5 text-primary hover:text-primary/80 transition-colors text-sm font-semibold focus-visible:ring-2 focus-visible:ring-primary rounded"
               >
-                View research case study
+                {detailLabel}
                 <ArrowRight
                   size={16}
                   className="transition-transform group-hover/link:translate-x-0.5"

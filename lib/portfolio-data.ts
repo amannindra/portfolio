@@ -277,6 +277,8 @@ Previously, I worked on computer vision for autonomous vehicles, developing lane
         "Streamlit",
         "Scientific Computing",
       ],
+      detailHref: "/LLNL/",
+      detailLabel: "View research poster",
       images: [
         {
           src: "/LLNL.jpeg",
