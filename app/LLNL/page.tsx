@@ -40,10 +40,10 @@ export default function LLNLPage() {
             alt={poster.alt}
             width={1920}
             height={1080}
-            className="w-full h-auto rounded-lg border border-border shadow-md mb-2"
+            className="w-3/4 h-auto mx-auto rounded-lg border border-border shadow-md mb-2"
           />
         </a>
-        <p className="text-sm text-muted-foreground mb-10">
+        <p className="text-sm text-muted-foreground text-center mb-10">
           Click the poster to open it full size.
         </p>
 
