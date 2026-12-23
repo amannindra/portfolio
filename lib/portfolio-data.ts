@@ -138,10 +138,8 @@ export const portfolioData = {
       "Third-year Data Science student at UC San Diego interested in computer vision, NLP, and efficient machine learning on real hardware.",
   },
 
-  // Resume — change the PDF here (file must be in /public)
   resume: {
-    // pdfPath: "/Aman_Nindra_UCSD.pdf",
-    pdfPath: "/Aman_Nindra_UCSD_17.pdf",
+    pdfPath: "/resume",
   },
 
   // About Section — wrap any phrase in **double asterisks** to make it bold.
