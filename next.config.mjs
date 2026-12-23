@@ -3,6 +3,12 @@ import { readdir } from "node:fs/promises";
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   trailingSlash: true,
+  async headers() {
+    return [{
+      source: "/current_transcript/:path*",
+      headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+    }];
+  },
   async rewrites() {
     const files = await readdir(new URL("./public/current_resume/", import.meta.url), {
       withFileTypes: true,
