@@ -4,10 +4,10 @@ import { readdir } from "node:fs/promises";
 const nextConfig = {
   trailingSlash: true,
   async headers() {
-    return [{
-      source: "/current_transcript/:path*",
+    return ["/current_transcript/:path*", "/university_verification/:path*"].map((source) => ({
+      source,
       headers: [{ key: "X-Robots-Tag", value: "noindex" }],
-    }];
+    }));
   },
   async rewrites() {
     const files = await readdir(new URL("./public/current_resume/", import.meta.url), {
